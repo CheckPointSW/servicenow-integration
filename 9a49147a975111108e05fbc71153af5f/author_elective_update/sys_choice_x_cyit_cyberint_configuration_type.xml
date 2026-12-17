@@ -8,9 +8,9 @@
             <sys_created_on>2022-09-06 15:32:33</sys_created_on>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>type</sys_name>
-            <sys_package display_value="Cyberint App" source="x_cyit_cyberint">9a49147a975111108e05fbc71153af5f</sys_package>
+            <sys_package display_value="Check Point Exposure Management Alerts" source="x_cyit_cyberint">9a49147a975111108e05fbc71153af5f</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Cyberint App">9a49147a975111108e05fbc71153af5f</sys_scope>
+            <sys_scope display_value="Check Point Exposure Management Alerts">9a49147a975111108e05fbc71153af5f</sys_scope>
             <sys_update_name>sys_choice_x_cyit_cyberint_configuration_type</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2022-09-06 15:32:33</sys_updated_on>
@@ -698,6 +698,272 @@
             <sys_updated_by>KirillL</sys_updated_by>
             <sys_updated_on>2026-01-07 13:23:39</sys_updated_on>
             <value>web_app_security</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>carding</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>36</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:34:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:34:05</sys_updated_on>
+            <value>carding</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>business logic bypass</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>37</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:34:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:34:37</sys_updated_on>
+            <value>business_logic_bypass</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>compromised customer credentials</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>38</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:34:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:34:53</sys_updated_on>
+            <value>compromised_customer_credentials</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>compromised access token</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>39</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:35:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:35:10</sys_updated_on>
+            <value>compromised_access_token</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>certificate authority issues</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:35:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:35:28</sys_updated_on>
+            <value>certificate_authority_issues</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>ssl tls</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>41</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:36:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:36:01</sys_updated_on>
+            <value>ssl_tls</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>user defined saved query</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>42</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:36:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:36:19</sys_updated_on>
+            <value>user_defined_saved_query</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>vendor incident</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>43</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:36:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:36:32</sys_updated_on>
+            <value>vendor_incident</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>vulnerabilities</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>44</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:36:42</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:36:42</sys_updated_on>
+            <value>vulnerabilities</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>exposed api endpoint</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>45</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:36:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:36:58</sys_updated_on>
+            <value>exposed_api_endpoint</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>exposed mcp</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>46</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:37:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:37:30</sys_updated_on>
+            <value>exposed_mcp</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>other</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>47</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:37:42</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:37:42</sys_updated_on>
+            <value>other</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>active threat response</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>48</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:38:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:38:02</sys_updated_on>
+            <value>active_threat_response</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>indicator</label>
+            <language>en</language>
+            <name>x_cyit_cyberint_configuration</name>
+            <sequence>49</sequence>
+            <synonyms/>
+            <sys_created_by>KirillL</sys_created_by>
+            <sys_created_on>2026-12-17 12:38:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>KirillL</sys_updated_by>
+            <sys_updated_on>2026-12-17 12:38:13</sys_updated_on>
+            <value>indicator</value>
         </sys_choice>
     </sys_choice>
 </record_update>
