@@ -54,9 +54,9 @@
         <sys_created_by>KirillL</sys_created_by>
         <sys_created_on>2026-08-05 09:46:23</sys_created_on>
         <sys_name>Infinity Portal Region</sys_name>
-        <sys_package display_value="Check Point Exposure Management Alerts (Cyberint)" source="x_cyit_cyberint">9a49147a975111108e05fbc71153af5f</sys_package>
+        <sys_package display_value="Check Point Exposure Management Alerts" source="x_cyit_cyberint">9a49147a975111108e05fbc71153af5f</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Check Point Exposure Management Alerts (Cyberint)">9a49147a975111108e05fbc71153af5f</sys_scope>
+        <sys_scope display_value="Check Point Exposure Management Alerts">9a49147a975111108e05fbc71153af5f</sys_scope>
         <sys_update_name>sys_dictionary_x_cyit_cyberint_configuration_infinity_portal_region</sys_update_name>
         <sys_updated_by>KirillL</sys_updated_by>
         <sys_updated_on>2026-08-05 10:40:19</sys_updated_on>
