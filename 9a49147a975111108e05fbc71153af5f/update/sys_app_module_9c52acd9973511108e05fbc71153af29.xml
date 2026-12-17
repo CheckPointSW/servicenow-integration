@@ -8,6 +8,7 @@
         <hint/>
         <homepage/>
         <image/>
+        <karuna_route/>
         <link_type>LIST</link_type>
         <map_page/>
         <mobile_title>Configurations</mobile_title>
@@ -27,17 +28,17 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>9c52acd9973511108e05fbc71153af29</sys_id>
-        <sys_mod_count>6</sys_mod_count>
-        <sys_name>Configuration</sys_name>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Configurations</sys_name>
         <sys_overrides/>
-        <sys_package display_value="Check Point Exposure Management Alerts (Cyberint)" source="x_cyit_cyberint">9a49147a975111108e05fbc71153af5f</sys_package>
+        <sys_package display_value="Check Point Exposure Management Alerts" source="x_cyit_cyberint">9a49147a975111108e05fbc71153af5f</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Check Point Exposure Management Alerts (Cyberint)">9a49147a975111108e05fbc71153af5f</sys_scope>
+        <sys_scope display_value="Check Point Exposure Management Alerts">9a49147a975111108e05fbc71153af5f</sys_scope>
         <sys_update_name>sys_app_module_9c52acd9973511108e05fbc71153af29</sys_update_name>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2022-09-20 13:29:08</sys_updated_on>
+        <sys_updated_by>KirillL</sys_updated_by>
+        <sys_updated_on>2026-12-17 12:42:02</sys_updated_on>
         <timeline_page/>
-        <title>Configuration</title>
+        <title>Configurations</title>
         <uncancelable>false</uncancelable>
         <ux_list/>
         <view_name/>

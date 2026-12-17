@@ -75,6 +75,20 @@
                 <element inactive_on_update="false" label="victim report" sequence="33" value="victim_report"/>
                 <element inactive_on_update="false" label="website vulnerabilities" sequence="34" value="website_vulnerabilities"/>
                 <element inactive_on_update="false" label="web app security" sequence="35" value="web_app_security"/>
+                <element inactive_on_update="false" label="carding" sequence="36" value="carding"/>
+                <element inactive_on_update="false" label="business logic bypass" sequence="37" value="business_logic_bypass"/>
+                <element inactive_on_update="false" label="compromised customer credentials" sequence="38" value="compromised_customer_credentials"/>
+                <element inactive_on_update="false" label="compromised access token" sequence="39" value="compromised_access_token"/>
+                <element inactive_on_update="false" label="certificate authority issues" sequence="40" value="certificate_authority_issues"/>
+                <element inactive_on_update="false" label="ssl tls" sequence="41" value="ssl_tls"/>
+                <element inactive_on_update="false" label="user defined saved query" sequence="42" value="user_defined_saved_query"/>
+                <element inactive_on_update="false" label="vendor incident" sequence="43" value="vendor_incident"/>
+                <element inactive_on_update="false" label="vulnerabilities" sequence="44" value="vulnerabilities"/>
+                <element inactive_on_update="false" label="exposed api endpoint" sequence="45" value="exposed_api_endpoint"/>
+                <element inactive_on_update="false" label="exposed mcp" sequence="46" value="exposed_mcp"/>
+                <element inactive_on_update="false" label="other" sequence="47" value="other"/>
+                <element inactive_on_update="false" label="active threat response" sequence="48" value="active_threat_response"/>
+                <element inactive_on_update="false" label="indicator" sequence="49" value="indicator"/>
             </choice>
         </element>
         <element label="Updated date" max_length="40" name="updated_date" type="glide_date_time"/>
